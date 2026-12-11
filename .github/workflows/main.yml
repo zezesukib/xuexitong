@@ -68,7 +68,7 @@ jobs:
           -p "$CHAOXING_PASSWORD"
           -l "$CHAOXING_COURSE_LIST"
           -s 2
-          -j 2
+          -j 1
 
       - name: 7. 上传日志（失败也上传）
         if: always()
